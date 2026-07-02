@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Rivendo — Il tuo registro</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rivendo">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Work+Sans:wght@400;500;600&display=swap');
+
+  :root{
+    --bg:#241F2E; --bg-soft:#332B41; --paper:#F7F1E6; --paper-dim:#EDE4D3;
+    --ink:#241F2E; --ink-soft:#5C5468; --gold:#C9A227; --rose:#B5697A;
+    --sage:#6E8B63; --rust:#B4552F; --line:rgba(36,31,46,0.12);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);font-family:'Work Sans',Arial,sans-serif;color:var(--ink);}
+  #app{max-width:1000px;margin:0 auto;padding:20px 16px 60px;}
+
+  .wordmark{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:30px;color:var(--paper);display:flex;align-items:baseline;gap:8px;}
+  .wordmark .dot{color:var(--gold);}
+  .tagline{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(247,241,230,.55);margin:2px 0 20px;}
+
+  .quickbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:22px;}
+  .quickbtn{background:var(--gold);color:var(--ink);border:none;border-radius:12px;padding:14px 12px;font-family:'Work Sans',sans-serif;font-weight:600;font-size:14px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;transition:transform .1s;}
+  .quickbtn:hover{transform:translateY(-2px);}
+  .quickbtn .ic{font-size:22px;}
+  .quickbtn.alt{background:var(--paper);}
+  .quickbtn.alt2{background:var(--rose);color:#fff;}
+  .quickbtn.alt3{background:var(--sage);color:#fff;}
+
+  .tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap;}
+  .tab{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase;background:var(--bg-soft);color:rgba(247,241,230,.7);border:1px solid rgba(247,241,230,.12);padding:9px 16px;border-radius:999px;cursor:pointer;}
+  .tab.active{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:600;}
+
+  .panel{background:var(--paper);border-radius:16px;padding:22px;}
+
+  .tagrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-bottom:24px;}
+  .tag{position:relative;background:var(--paper);border:1.5px solid var(--ink);border-radius:4px 12px 12px 4px;padding:14px 12px 12px 18px;}
+  .tag::before{content:'';position:absolute;left:-7px;top:12px;width:11px;height:11px;background:var(--bg);border:1.5px solid var(--ink);border-radius:50%;}
+  .taglabel{font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-soft);margin-bottom:5px;}
+  .tagvalue{font-family:'Fraunces',Georgia,serif;font-size:23px;font-weight:600;line-height:1;}
+  .tagvalue.pos{color:var(--sage);} .tagvalue.neg{color:var(--rust);}
+  .tagsub{font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--ink-soft);margin-top:5px;}
+
+  .sectiontitle{font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:600;margin:0 0 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;}
+
+  .grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;}
+  @media(max-width:720px){.grid2{grid-template-columns:1fr;} .quickbar{grid-template-columns:repeat(2,1fr);}}
+
+  .card{background:var(--paper-dim);border-radius:12px;padding:16px;}
+
+  .itemrow{display:flex;align-items:center;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line);}
+  .itemrow:last-child{border-bottom:none;}
+  .thumb{width:42px;height:42px;border-radius:8px;object-fit:cover;background:var(--paper);border:1px solid var(--line);flex-shrink:0;}
+  .thumb.placeholder{display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--ink-soft);}
+  .itembody{flex:1;min-width:0;}
+  .itemtitle{font-weight:600;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .itemmeta{font-size:11px;color:var(--ink-soft);}
+  .itemamount{font-family:'IBM Plex Mono',monospace;font-size:13px;text-align:right;white-space:nowrap;}
+
+  .pill{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;padding:3px 8px;border-radius:999px;letter-spacing:.03em;}
+  .pill.disponibile{background:rgba(201,162,39,.18);color:#8a6d13;}
+  .pill.venduto{background:rgba(110,139,99,.2);color:var(--sage);}
+  .pill.entrata{background:rgba(110,139,99,.2);color:var(--sage);}
+  .pill.uscita{background:rgba(180,85,47,.15);color:var(--rust);}
+
+  .btn{font-family:'Work Sans',sans-serif;font-weight:600;font-size:13px;background:var(--ink);color:var(--paper);border:none;padding:10px 16px;border-radius:8px;cursor:pointer;}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+  .btn.small{padding:6px 11px;font-size:11.5px;}
+  .btn.danger{background:var(--rust);color:#fff;}
+  .btn.wa{background:#25D366;color:#fff;}
+  .btn.block{width:100%;margin-top:10px;}
+  .iconbtn{background:none;border:none;cursor:pointer;font-size:16px;padding:4px;}
+
+  .filterrow{display:flex;gap:6px;flex-wrap:wrap;}
+  .filterbtn{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;padding:7px 12px;border-radius:999px;cursor:pointer;border:1px solid var(--line);background:var(--paper-dim);color:var(--ink-soft);}
+  .filterbtn.active{background:var(--gold);color:var(--ink);border-color:var(--gold);}
+
+  .formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .field{display:flex;flex-direction:column;gap:5px;}
+  .field.full{grid-column:1/-1;}
+  .field label{font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-soft);}
+  .field input,.field select{font-family:'Work Sans',sans-serif;font-size:14px;padding:10px;border-radius:8px;border:1.5px solid var(--line);background:#fff;color:var(--ink);}
+  .field input:focus,.field select:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold);}
+
+  .photopick{display:flex;align-items:center;gap:12px;}
+  .photopreview{width:64px;height:64px;border-radius:10px;object-fit:cover;background:var(--paper-dim);border:1.5px dashed var(--line);}
+  .photobtn{background:var(--paper-dim);border:1.5px dashed var(--ink-soft);border-radius:10px;padding:10px 14px;font-size:13px;cursor:pointer;font-family:'Work Sans',sans-serif;}
+
+  .empty{text-align:center;padding:28px 10px;color:var(--ink-soft);font-family:'IBM Plex Mono',monospace;font-size:12px;}
+
+  .modalback{position:fixed;inset:0;background:rgba(36,31,46,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:14px;}
+  .modal{background:var(--paper);border-radius:16px;padding:22px;width:100%;max-width:460px;max-height:88vh;overflow-y:auto;}
+  .modaltitle{font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:600;margin:0 0 14px;}
+  .modalactions{display:flex;justify-content:flex-end;gap:10px;margin-top:16px;}
+
+  .slider-row{display:flex;align-items:center;gap:12px;}
+  .slider-row input[type=range]{flex:1;accent-color:var(--gold);}
+  .splitlabel{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-soft);display:flex;justify-content:space-between;margin-top:4px;}
+
+  .rowactions{display:flex;gap:6px;}
+  .gearbtn{position:absolute;top:20px;right:16px;background:none;border:none;color:rgba(247,241,230,.6);font-size:20px;cursor:pointer;}
+  .genfield{margin-bottom:10px;}
+  .genoutput{background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:10px;font-size:13.5px;white-space:pre-wrap;margin-bottom:8px;}
+  .genlabel{font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;color:var(--ink-soft);margin-bottom:4px;}
+  .copybar{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;}
+  #app{position:relative;}
+
+  .chartcard{background:var(--paper-dim);border-radius:12px;padding:16px;}
+  .chartlegend{display:flex;gap:14px;font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--ink-soft);margin-top:8px;}
+  .chartlegend span{display:flex;align-items:center;gap:5px;}
+  .dot-sw{width:9px;height:9px;border-radius:2px;display:inline-block;}
+
+  .catbar-row{display:flex;align-items:center;gap:10px;margin-bottom:9px;}
+  .catbar-label{width:110px;font-size:12px;flex-shrink:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .catbar-track{flex:1;background:rgba(36,31,46,.08);border-radius:6px;height:18px;overflow:hidden;}
+  .catbar-fill{height:100%;background:var(--gold);border-radius:6px;}
+  .catbar-val{width:70px;text-align:right;font-family:'IBM Plex Mono',monospace;font-size:11px;flex-shrink:0;}
+
+  .aicard{background:linear-gradient(135deg, var(--bg), var(--bg-soft));border-radius:14px;padding:18px;color:var(--paper);}
+  .aicard .sectiontitle{color:var(--paper);}
+  .ai-output{background:rgba(247,241,230,.08);border:1px solid rgba(247,241,230,.15);border-radius:10px;padding:12px;font-size:13px;white-space:pre-wrap;margin-top:10px;line-height:1.5;}
+  .ai-hint{font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:rgba(247,241,230,.55);margin-top:8px;}
+  .btn.ai{background:var(--gold);color:var(--ink);}
+
+  .translate-box{background:var(--paper-dim);border-radius:12px;padding:16px;margin-bottom:20px;}
+  .translate-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  @media(max-width:720px){.translate-grid{grid-template-columns:1fr;}}
+  .translate-grid textarea{font-family:'Work Sans',sans-serif;font-size:13.5px;padding:10px;border-radius:8px;border:1.5px solid var(--line);width:100%;min-height:80px;resize:vertical;}
+
+  .photo-multi-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;}
+  .photo-multi-item{position:relative;width:64px;height:64px;}
+  .photo-multi-item img{width:100%;height:100%;object-fit:cover;border-radius:8px;border:1.5px solid var(--line);}
+  .photo-multi-item.cover img{border-color:var(--gold);border-width:2.5px;}
+  .photo-x{position:absolute;top:-6px;right:-6px;background:var(--rust);color:#fff;border:none;border-radius:50%;width:18px;height:18px;font-size:11px;cursor:pointer;line-height:1;}
+  .photo-star{position:absolute;bottom:-6px;left:-6px;background:var(--gold);color:var(--ink);border:none;border-radius:50%;width:18px;height:18px;font-size:10px;cursor:pointer;}
+  .photo-enhance-btn{font-size:10px;margin-top:4px;}
+
+  .currency-row{display:flex;gap:8px;align-items:flex-end;}
+  .currency-row .field{flex:1;}
+  .currency-row select{max-width:80px;}
+  .cambio-note{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--ink-soft);margin-top:4px;grid-column:1/-1;}
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+const LS_KEYS = { capi:'rivendo_capi', movimenti:'rivendo_movimenti', fornitori:'rivendo_fornitori', settings:'rivendo_settings' };
+const PIATTAFORME = ['Vinted','eBay','Depop','Vinted Pro','Vendita diretta','Fiere/Mercatini','Altro'];
+const CATEGORIE_MOV = ['Spedizione','Materiali (buste/etichette)','Abbonamento piattaforma','Trasporti','Attrezzatura','Altro'];
+
+// Modelli titolo/descrizione per tipo di capo. {marca} {nome} {taglia} {colore} {condizione} {dettagli} vengono sostituiti.
+const CONDIZIONI = ['Nuovo con cartellino','Come nuovo','Ottime condizioni','Buone condizioni','Da vedere'];
+const TEMPLATE_CATEGORIE = {
+  'Scarpe': {
+    titolo: "{marca} {nome} {taglia} - {colore}",
+    corpo: "Scarpe {marca} modello {nome}, taglia {taglia}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nSuola e tomaia controllate, nessun cattivo odore. Misure precise su richiesta.\nSpedizione veloce e imballo curato \ud83d\udce6"
+  },
+  'Magliette': {
+    titolo: "{marca} T-shirt {nome} {taglia} {colore}",
+    corpo: "T-shirt {marca}, taglia {taglia}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nTessuto controllato, nessun difetto se non indicato.\nPerfetta per la stagione, ideale da abbinare! \ud83d\udc55"
+  },
+  'Felpe': {
+    titolo: "{marca} Felpa {nome} {taglia} {colore}",
+    corpo: "Felpa {marca}, taglia {taglia}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nCalda e comoda, perfetta per la mezza stagione.\nSpedizione rapida \ud83d\udce6"
+  },
+  'Pantaloncini': {
+    titolo: "{marca} Pantaloncini {nome} {taglia} {colore}",
+    corpo: "Pantaloncini {marca}, taglia {taglia}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nComodi e versatili, perfetti per l'estate.\nMisure disponibili su richiesta."
+  },
+  'Jeans/Pantaloni': {
+    titolo: "{marca} {nome} {taglia} {colore}",
+    corpo: "Pantalone {marca}, modello {nome}, taglia {taglia}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nVita/lunghezza su richiesta. Nessuno strappo se non indicato."
+  },
+  'Giacche/Cappotti': {
+    titolo: "{marca} {nome} {taglia} {colore}",
+    corpo: "Giacca {marca}, modello {nome}, taglia {taglia}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nCapo di tendenza, perfetto per la stagione. Foto reali, nessun difetto se non segnalato."
+  },
+  'Vestiti/Abiti': {
+    titolo: "{marca} Abito {nome} {taglia} {colore}",
+    corpo: "Abito {marca}, taglia {taglia}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nElegante e versatile. Nessun difetto se non indicato."
+  },
+  'Borse/Accessori': {
+    titolo: "{marca} {nome} {colore}",
+    corpo: "{nome} {marca}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nInterno pulito, chiusura funzionante. Foto reali."
+  },
+  'Altro': {
+    titolo: "{marca} {nome} {taglia} {colore}",
+    corpo: "{nome} {marca}, taglia {taglia}, colore {colore}.\nCondizioni: {condizione}.\n{dettagli}\nSpedizione curata e veloce \ud83d\udce6"
+  }
+};
+function mapCategoriaToTemplate(cat){
+  const c = (cat||'').toLowerCase();
+  if(c.includes('scarp')) return 'Scarpe';
+  if(c.includes('maglie') || c.includes('t-shirt') || c.includes('tshirt')) return 'Magliette';
+  if(c.includes('felp')) return 'Felpe';
+  if(c.includes('pantalonc') || c.includes('short')) return 'Pantaloncini';
+  if(c.includes('jeans') || c.includes('pantalon')) return 'Jeans/Pantaloni';
+  if(c.includes('giacc') || c.includes('cappott') || c.includes('piumin')) return 'Giacche/Cappotti';
+  if(c.includes('abit') || c.includes('vestit')) return 'Vestiti/Abiti';
+  if(c.includes('bors') || c.includes('accessor') || c.includes('cintur')) return 'Borse/Accessori';
+  return 'Altro';
+}
+function generaAnnuncio(capo, extra){
+  const tplKey = extra.categoriaTemplate || mapCategoriaToTemplate(capo.categoria);
+  const tpl = TEMPLATE_CATEGORIE[tplKey] || TEMPLATE_CATEGORIE['Altro'];
+  const vals = {
+    marca: extra.marca || '', nome: capo.nome || '', taglia: capo.taglia || 'unica',
+    colore: extra.colore || '', condizione: extra.condizione || CONDIZIONI[1],
+    dettagli: extra.dettagli || ''
+  };
+  const fill = (s) => s.replace(/\{(\w+)\}/g, (_, k) => vals[k] || '').replace(/[ \t]+/g,' ').replace(/\n\s*\n\s*\n/g,'\n\n').trim();
+  return { titolo: fill(tpl.titolo).replace(/\s+/g,' ').trim(), descrizione: fill(tpl.corpo) };
+}
+
+function load(key, fallback){
+  try{ const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+  catch(e){ return fallback; }
+}
+function save(key, value){ try{ localStorage.setItem(key, JSON.stringify(value)); }catch(e){ console.error('Salvataggio non riuscito', e); } }
+
+let state = {
+  tab: 'dashboard',
+  capi: load(LS_KEYS.capi, []),
+  movimenti: load(LS_KEYS.movimenti, []),
+  fornitori: load(LS_KEYS.fornitori, []),
+  settings: load(LS_KEYS.settings, { reinvestPct: 50, apiKey: '', paypalMarkupPct: 4, usdRateCache: null }),
+  modal: null,
+  filtroMagazzino: 'tutti',
+};
+
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+function fmt(n){ return (Number(n)||0).toLocaleString('it-IT',{style:'currency',currency:'EUR'}); }
+function fmtDate(d){ if(!d) return '—'; return new Date(d).toLocaleDateString('it-IT',{day:'2-digit',month:'short',year:'numeric'}); }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function waLink(numero){
+  const digits = String(numero||'').replace(/[^0-9]/g,'');
+  return digits ? 'https://wa.me/' + digits : null;
+}
+
+function setState(patch){ state = {...state, ...patch}; render(); }
+
+// ---------- cambio USD -> EUR (stile PayPal: cambio live + maggiorazione) ----------
+async function getUsdEurRate(){
+  const cache = state.settings.usdRateCache;
+  const oraGiorni = 1000*60*60*24;
+  if(cache && (Date.now() - cache.timestamp) < oraGiorni) return cache.rate;
+  try{
+    const resp = await fetch('https://open.er-api.com/v6/latest/USD');
+    const data = await resp.json();
+    const rate = data?.rates?.EUR;
+    if(rate){ saveSettings({usdRateCache:{rate, timestamp: Date.now()}}); return rate; }
+  }catch(e){ console.error('Cambio non disponibile', e); }
+  return cache ? cache.rate : null;
+}
+function convertUsdToEur(usd, baseRate){
+  const markup = Number(state.settings.paypalMarkupPct)||0;
+  return usd * baseRate * (1 + markup/100);
+}
+
+// ---------- traduzione IT -> EN ----------
+async function traduciITtoEN(testo){
+  if(state.settings.apiKey){
+    const resp = await fetch('https://api.anthropic.com/v1/messages', {
+      method:'POST',
+      headers:{'Content-Type':'application/json','x-api-key':state.settings.apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
+      body: JSON.stringify({model:'claude-sonnet-4-6', max_tokens:300, messages:[{role:'user', content:`Traduci in inglese, tono cordiale da messaggio WhatsApp a un fornitore, SOLO la traduzione senza altro testo:\n${testo}`}]})
+    });
+    const data = await resp.json();
+    return (data.content||[]).map(b=>b.text||'').join('').trim();
+  }
+  const resp = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(testo)}&langpair=it|en`);
+  const data = await resp.json();
+  return data?.responseData?.translatedText || '';
+}
+
+// ---------- assistente AI (basato sui TUOI dati, non su trend live) ----------
+async function chiamaClaudeTesto(prompt){
+  const resp = await fetch('https://api.anthropic.com/v1/messages', {
+    method:'POST',
+    headers:{'Content-Type':'application/json','x-api-key':state.settings.apiKey,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
+    body: JSON.stringify({model:'claude-sonnet-4-6', max_tokens:600, messages:[{role:'user', content:prompt}]})
+  });
+  const data = await resp.json();
+  return (data.content||[]).map(b=>b.text||'').join('').trim();
+}
+function categoriaStatsPerAI(){
+  const venduti = state.capi.filter(c=>c.stato==='venduto');
+  const map = {};
+  venduti.forEach(c=>{
+    const k = (c.categoria||'Non specificata').trim() || 'Non specificata';
+    if(!map[k]) map[k] = {n:0, entrate:0, margine:0};
+    map[k].n++; map[k].entrate += Number(c.prezzoVendita)||0;
+    map[k].margine += (Number(c.prezzoVendita)||0)-(Number(c.costoAcquisto)||0)-(Number(c.speseAggiuntive)||0);
+  });
+  return Object.entries(map).map(([cat,v])=>`${cat}: ${v.n} venduti, margine totale ${fmt(v.margine)}, margine medio ${fmt(v.margine/v.n)}`).join('\n');
+}
+
+// ---------- mini grafici SVG (senza librerie esterne) ----------
+function meseLabel(d){ return new Date(d).toLocaleDateString('it-IT',{month:'short'}); }
+function raccogliEventiMensili(){
+  const eventi = [
+    ...state.capi.filter(c=>c.stato==='venduto' && c.dataVendita).map(c=>({data:c.dataVendita, entrata:Number(c.prezzoVendita)||0, uscita:0})),
+    ...state.capi.filter(c=>c.dataAcquisto).map(c=>({data:c.dataAcquisto, entrata:0, uscita:(Number(c.costoAcquisto)||0)+(Number(c.speseAggiuntive)||0)})),
+    ...state.movimenti.filter(m=>m.data).map(m=>({data:m.data, entrata: m.tipo==='entrata'?Number(m.importo)||0:0, uscita: m.tipo==='uscita'?Number(m.importo)||0:0})),
+  ];
+  const oggi = new Date();
+  const mesi = [];
+  for(let i=5;i>=0;i--){
+    const d = new Date(oggi.getFullYear(), oggi.getMonth()-i, 1);
+    mesi.push({key:`${d.getFullYear()}-${d.getMonth()}`, label: meseLabel(d), entrate:0, uscite:0});
+  }
+  eventi.forEach(e=>{
+    const d = new Date(e.data);
+    const key = `${d.getFullYear()}-${d.getMonth()}`;
+    const m = mesi.find(mm=>mm.key===key);
+    if(m){ m.entrate += e.entrata; m.uscite += e.uscita; }
+  });
+  return mesi;
+}
+function svgBarChartMensile(mesi){
+  const w=520, h=180, padL=36, padB=22, padT=10;
+  const max = Math.max(1, ...mesi.map(m=>Math.max(m.entrate,m.uscite)));
+  const groupW = (w-padL-10)/mesi.length;
+  const barW = groupW/2.6;
+  let bars='';
+  mesi.forEach((m,i)=>{
+    const x0 = padL + i*groupW + 6;
+    const he = (m.entrate/max)*(h-padT-padB);
+    const hu = (m.uscite/max)*(h-padT-padB);
+    bars += `<rect x="${x0}" y="${h-padB-he}" width="${barW}" height="${he}" fill="#6E8B63" rx="2"/>`;
+    bars += `<rect x="${x0+barW+3}" y="${h-padB-hu}" width="${barW}" height="${hu}" fill="#B4552F" rx="2"/>`;
+    bars += `<text x="${x0+barW}" y="${h-6}" font-family="IBM Plex Mono" font-size="9" fill="#5C5468" text-anchor="middle">${m.label}</text>`;
+  });
+  return `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto;">
+    <line x1="${padL}" y1="${h-padB}" x2="${w-6}" y2="${h-padB}" stroke="#5C5468" stroke-width="1" opacity="0.3"/>
+    ${bars}
+  </svg>`;
+}
+function svgLineChartSaldo(mesi){
+  const w=520, h=140, padL=40, padB=20, padT=14;
+  let cum=0;
+  const punti = mesi.map(m=>{ cum += (m.entrate-m.uscite); return cum; });
+  const max = Math.max(1, ...punti.map(v=>Math.abs(v)));
+  const stepX = (w-padL-14)/(punti.length-1||1);
+  const midY = h/2;
+  const coords = punti.map((v,i)=>{
+    const x = padL + i*stepX;
+    const y = midY - (v/max)*(midY-padT);
+    return `${x},${y}`;
+  });
+  const path = 'M' + coords.join(' L');
+  const lastPositive = punti[punti.length-1] >= 0;
+  return `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto;">
+    <line x1="${padL}" y1="${midY}" x2="${w-6}" y2="${midY}" stroke="#5C5468" stroke-width="1" opacity="0.25"/>
+    <path d="${path}" fill="none" stroke="${lastPositive?'#6E8B63':'#B4552F'}" stroke-width="2.5"/>
+    ${coords.map(c=>`<circle cx="${c.split(',')[0]}" cy="${c.split(',')[1]}" r="3" fill="${lastPositive?'#6E8B63':'#B4552F'}"/>`).join('')}
+    ${mesi.map((m,i)=>`<text x="${padL+i*stepX}" y="${h-4}" font-family="IBM Plex Mono" font-size="9" fill="#5C5468" text-anchor="middle">${m.label}</text>`).join('')}
+  </svg>`;
+}
+
+// ---------- computed stats ----------
+function computeStats(){
+  const venduti = state.capi.filter(c => c.stato === 'venduto');
+  const disponibili = state.capi.filter(c => c.stato === 'disponibile');
+  const entrateCapi = venduti.reduce((s,c) => s + (Number(c.prezzoVendita)||0), 0);
+  const usciteCapi = state.capi.reduce((s,c) => s + (Number(c.costoAcquisto)||0) + (Number(c.speseAggiuntive)||0), 0);
+  const entrateMov = state.movimenti.filter(m => m.tipo === 'entrata').reduce((s,m) => s + Number(m.importo||0), 0);
+  const usciteMov = state.movimenti.filter(m => m.tipo === 'uscita').reduce((s,m) => s + Number(m.importo||0), 0);
+  const entrateTotali = entrateCapi + entrateMov;
+  const usciteTotali = usciteCapi + usciteMov;
+  const margineVenduti = venduti.reduce((s,c) => s + ((Number(c.prezzoVendita)||0) - (Number(c.costoAcquisto)||0) - (Number(c.speseAggiuntive)||0)), 0);
+  const valoreMagazzino = disponibili.reduce((s,c) => s + (Number(c.costoAcquisto)||0), 0);
+  const saldo = entrateTotali - usciteTotali;
+  const utileDisponibile = Math.max(saldo, 0);
+  const pct = Number(state.settings.reinvestPct)||0;
+  const daReinvestire = utileDisponibile * pct / 100;
+  const daAccantonare = utileDisponibile - daReinvestire;
+  return { entrateTotali, usciteTotali, saldo, margineVenduti, valoreMagazzino, nDisponibili: disponibili.length, nVenduti: venduti.length, daReinvestire, daAccantonare };
+}
+
+// ---------- persistence helpers ----------
+function addCapo(c){ state.capi = [...state.capi, {...c, id: uid()}]; save(LS_KEYS.capi, state.capi); }
+function updateCapo(id, patch){ state.capi = state.capi.map(c => c.id===id ? {...c,...patch} : c); save(LS_KEYS.capi, state.capi); }
+function deleteCapo(id){ state.capi = state.capi.filter(c => c.id!==id); save(LS_KEYS.capi, state.capi); }
+function addMovimento(m){ state.movimenti = [...state.movimenti, {...m, id: uid()}]; save(LS_KEYS.movimenti, state.movimenti); }
+function deleteMovimento(id){ state.movimenti = state.movimenti.filter(m => m.id!==id); save(LS_KEYS.movimenti, state.movimenti); }
+function addFornitore(f){ state.fornitori = [...state.fornitori, {...f, id: uid()}]; save(LS_KEYS.fornitori, state.fornitori); }
+function deleteFornitore(id){ state.fornitori = state.fornitori.filter(f => f.id!==id); save(LS_KEYS.fornitori, state.fornitori); }
+function saveSettings(patch){ state.settings = {...state.settings, ...patch}; save(LS_KEYS.settings, state.settings); }
+
+// ---------- render ----------
+function render(){
+  const app = document.getElementById('app');
+  const stats = computeStats();
+  app.innerHTML = `
+    <button class="gearbtn" data-action="open-impostazioni" title="Impostazioni">⚙️</button>
+    <div class="wordmark">RIVENDO<span class="dot">.</span></div>
+    <div class="tagline">Il registro di chi rivende</div>
+
+    <div class="quickbar">
+      <button class="quickbtn" data-action="open-capo"><span class="ic">📷</span>Aggiungi capo</button>
+      <button class="quickbtn alt" data-action="open-movimento"><span class="ic">🧾</span>Nuovo movimento</button>
+      <button class="quickbtn alt2" data-action="open-fornitore"><span class="ic">💬</span>Nuovo fornitore</button>
+      <button class="quickbtn alt3" data-tab="magazzino"><span class="ic">📦</span>Vai al magazzino</button>
+    </div>
+
+    <div class="tabs">
+      <button class="tab ${state.tab==='dashboard'?'active':''}" data-tab="dashboard">Dashboard</button>
+      <button class="tab ${state.tab==='magazzino'?'active':''}" data-tab="magazzino">Magazzino</button>
+      <button class="tab ${state.tab==='movimenti'?'active':''}" data-tab="movimenti">Movimenti</button>
+      <button class="tab ${state.tab==='fornitori'?'active':''}" data-tab="fornitori">Fornitori</button>
+    </div>
+
+    <div class="panel">
+      ${state.tab==='dashboard' ? renderDashboard(stats) : ''}
+      ${state.tab==='magazzino' ? renderMagazzino() : ''}
+      ${state.tab==='movimenti' ? renderMovimenti() : ''}
+      ${state.tab==='fornitori' ? renderFornitori() : ''}
+    </div>
+
+    ${state.modal ? renderModal() : ''}
+  `;
+  attachHandlers();
+}
+
+function renderDashboard(stats){
+  const eventi = [
+    ...state.capi.filter(c=>c.stato==='venduto').map(c=>({tipo:'entrata',desc:`Venduto: ${c.nome}`,importo:Number(c.prezzoVendita)||0,data:c.dataVendita})),
+    ...state.capi.map(c=>({tipo:'uscita',desc:`Acquisto: ${c.nome}`,importo:Number(c.costoAcquisto)||0,data:c.dataAcquisto})),
+    ...state.movimenti.map(m=>({tipo:m.tipo,desc:m.descrizione,importo:Number(m.importo)||0,data:m.data})),
+  ].filter(e=>e.data).sort((a,b)=> new Date(b.data)-new Date(a.data)).slice(0,6);
+
+  // vendite per categoria
+  const venduti = state.capi.filter(c=>c.stato==='venduto');
+  const catMap = {};
+  venduti.forEach(c=>{
+    const k = (c.categoria||'Non specificata').trim() || 'Non specificata';
+    catMap[k] = (catMap[k]||0) + (Number(c.prezzoVendita)||0);
+  });
+  const catEntries = Object.entries(catMap).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  const catMax = Math.max(1, ...catEntries.map(e=>e[1]));
+
+  const mesi = raccogliEventiMensili();
+
+  return `
+    <div class="tagrow">
+      <div class="tag"><div class="taglabel">Saldo netto</div><div class="tagvalue ${stats.saldo>=0?'pos':'neg'}">${fmt(stats.saldo)}</div></div>
+      <div class="tag"><div class="taglabel">Entrate totali</div><div class="tagvalue pos">${fmt(stats.entrateTotali)}</div></div>
+      <div class="tag"><div class="taglabel">Uscite totali</div><div class="tagvalue neg">${fmt(stats.usciteTotali)}</div></div>
+      <div class="tag"><div class="taglabel">Margine su venduti</div><div class="tagvalue ${stats.margineVenduti>=0?'pos':'neg'}">${fmt(stats.margineVenduti)}</div><div class="tagsub">${stats.nVenduti} capi venduti</div></div>
+      <div class="tag"><div class="taglabel">In magazzino</div><div class="tagvalue">${stats.nDisponibili}</div><div class="tagsub">capitale: ${fmt(stats.valoreMagazzino)}</div></div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <div class="sectiontitle">Ultimi movimenti</div>
+        ${eventi.length===0 ? `<div class="empty">Ancora nessun movimento registrato.</div>` :
+          eventi.map(e => `
+            <div class="itemrow">
+              <div class="itembody"><div class="itemtitle">${esc(e.desc)}</div><div class="itemmeta">${fmtDate(e.data)}</div></div>
+              <div class="itemamount" style="color:${e.tipo==='entrata'?'var(--sage)':'var(--rust)'}">${e.tipo==='entrata'?'+':'−'}${fmt(e.importo)}</div>
+            </div>`).join('')}
+      </div>
+
+      <div class="card">
+        <div class="sectiontitle">Da reinvestire / da accantonare</div>
+        <div class="tagsub" style="margin-bottom:10px;">Sul saldo positivo disponibile: ${fmt(Math.max(stats.saldo,0))}</div>
+        <div class="slider-row"><input type="range" min="0" max="100" step="5" value="${state.settings.reinvestPct}" id="reinvest-slider"></div>
+        <div class="splitlabel"><span>Reinvestire</span><span>Accantonare</span></div>
+        <div style="display:flex;justify-content:space-between;margin-top:2px;">
+          <div class="tagvalue pos" style="font-size:19px;">${fmt(stats.daReinvestire)}</div>
+          <div class="tagvalue" style="font-size:19px;color:var(--rose);">${fmt(stats.daAccantonare)}</div>
+        </div>
+        <div class="tagsub" style="text-align:center;margin-top:6px;">${state.settings.reinvestPct}% reinvestito · ${100-state.settings.reinvestPct}% accantonato</div>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:18px;">
+      <div class="chartcard">
+        <div class="sectiontitle">Andamento mensile</div>
+        ${svgBarChartMensile(mesi)}
+        <div class="chartlegend"><span><i class="dot-sw" style="background:#6E8B63;"></i>Entrate</span><span><i class="dot-sw" style="background:#B4552F;"></i>Uscite</span></div>
+      </div>
+      <div class="chartcard">
+        <div class="sectiontitle">Saldo cumulato</div>
+        ${svgLineChartSaldo(mesi)}
+        <div class="tagsub">Andamento del saldo negli ultimi 6 mesi</div>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:18px;">
+      <div class="card">
+        <div class="sectiontitle">Vendite per categoria</div>
+        ${catEntries.length===0 ? `<div class="empty">Vendi qualche capo per vedere la ripartizione.</div>` :
+          catEntries.map(([cat,val]) => `
+            <div class="catbar-row">
+              <div class="catbar-label">${esc(cat)}</div>
+              <div class="catbar-track"><div class="catbar-fill" style="width:${(val/catMax*100).toFixed(0)}%;"></div></div>
+              <div class="catbar-val">${fmt(val)}</div>
+            </div>`).join('')}
+      </div>
+
+      <div class="aicard">
+        <div class="sectiontitle">✨ Assistente AI</div>
+        ${state.settings.apiKey ? `
+          <button class="btn ai small" data-action="ai-riepilogo">Riepilogo vendite</button>
+          <button class="btn ai small" data-action="ai-consigli" style="margin-left:8px;">Consigli capi da cercare</button>
+          <div id="ai-dash-status" class="ai-hint"></div>
+          <div id="ai-dash-output"></div>
+        ` : `
+          <div class="ai-hint">Aggiungi una tua chiave API Anthropic nelle Impostazioni (⚙️) per sbloccare riepiloghi automatici e consigli basati sulla tua cronologia di vendite.</div>
+        `}
+      </div>
+    </div>
+  `;
+}
+
+function renderMagazzino(){
+  const visibili = state.capi
+    .filter(c => state.filtroMagazzino==='tutti' ? true : c.stato===state.filtroMagazzino)
+    .sort((a,b)=> new Date(b.dataAcquisto||0) - new Date(a.dataAcquisto||0));
+
+  return `
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px;">
+      <div class="filterrow">
+        ${['tutti','disponibile','venduto'].map(f => `<button class="filterbtn ${state.filtroMagazzino===f?'active':''}" data-filtro="${f}">${f}</button>`).join('')}
+      </div>
+      <button class="btn" data-action="open-capo">+ Aggiungi capo</button>
+    </div>
+    ${visibili.length===0 ? `<div class="empty">Nessun capo qui. Aggiungine uno per iniziare a tracciare il magazzino.</div>` :
+      visibili.map(c => {
+        const margine = c.stato==='venduto' ? (Number(c.prezzoVendita)||0)-(Number(c.costoAcquisto)||0)-(Number(c.speseAggiuntive)||0) : null;
+        return `
+        <div class="itemrow">
+          ${c.foto ? `<img class="thumb" src="${c.foto}">` : `<div class="thumb placeholder">👕</div>`}
+          <div class="itembody">
+            <div class="itemtitle">${esc(c.nome)} <span class="pill ${c.stato}">${c.stato}</span></div>
+            <div class="itemmeta">${esc(c.categoria||'')}${c.taglia?' · '+esc(c.taglia):''} · ${esc(c.piattaforma||'')}</div>
+          </div>
+          <div style="text-align:right;">
+            <div class="itemamount">${fmt(c.costoAcquisto)}${c.stato==='venduto' ? ' → '+fmt(c.prezzoVendita) : ''}</div>
+            ${margine!=null ? `<div class="itemamount" style="color:${margine>=0?'var(--sage)':'var(--rust)'}">margine ${fmt(margine)}</div>` : ''}
+          </div>
+          <div class="rowactions">
+            <button class="btn ghost small" data-action="open-annuncio" data-id="${c.id}">✨ Annuncio</button>
+            <button class="btn ghost small" data-action="edit-capo" data-id="${c.id}">Modifica</button>
+            <button class="btn danger small" data-action="delete-capo" data-id="${c.id}">Elimina</button>
+          </div>
+        </div>`;
+      }).join('')}
+  `;
+}
+
+function renderMovimenti(){
+  const ordinati = [...state.movimenti].sort((a,b)=> new Date(b.data||0)-new Date(a.data||0));
+  return `
+    <div style="display:flex;justify-content:flex-end;margin-bottom:14px;">
+      <button class="btn" data-action="open-movimento">+ Aggiungi movimento</button>
+    </div>
+    ${ordinati.length===0 ? `<div class="empty">Nessun movimento extra. Usa questa sezione per spese e entrate non legate a un capo (spedizioni, materiali, abbonamenti...).</div>` :
+      ordinati.map(m => `
+        <div class="itemrow">
+          <div class="itembody">
+            <div class="itemtitle">${esc(m.descrizione)} <span class="pill ${m.tipo}">${m.tipo}</span></div>
+            <div class="itemmeta">${esc(m.categoria||'')} · ${fmtDate(m.data)}</div>
+          </div>
+          <div class="itemamount" style="color:${m.tipo==='entrata'?'var(--sage)':'var(--rust)'}">${m.tipo==='entrata'?'+':'−'}${fmt(m.importo)}</div>
+          <button class="iconbtn" data-action="delete-movimento" data-id="${m.id}" title="Elimina">🗑️</button>
+        </div>`).join('')}
+  `;
+}
+
+function renderFornitori(){
+  return `
+    <div class="translate-box">
+      <div class="sectiontitle">Traduci un messaggio per il fornitore (IT → EN)</div>
+      <div class="translate-grid">
+        <div><div class="genlabel">Italiano</div><textarea id="trad-input" placeholder="Scrivi qui il messaggio in italiano..."></textarea></div>
+        <div><div class="genlabel">Inglese</div><textarea id="trad-output" readonly placeholder="La traduzione comparirà qui"></textarea></div>
+      </div>
+      <div class="copybar">
+        <button type="button" class="btn small" data-action="traduci">Traduci</button>
+        <button type="button" class="btn small ghost" data-action="copia-traduzione">Copia traduzione</button>
+      </div>
+      <div class="tagsub" id="trad-status" style="margin-top:6px;"></div>
+    </div>
+    <div style="display:flex;justify-content:flex-end;margin-bottom:14px;">
+      <button class="btn" data-action="open-fornitore">+ Aggiungi fornitore</button>
+    </div>
+    ${state.fornitori.length===0 ? `<div class="empty">Aggiungi un fornitore per avere sempre a portata di click la chat WhatsApp.</div>` :
+      state.fornitori.map(f => `
+        <div class="itemrow">
+          <div class="thumb placeholder">🤝</div>
+          <div class="itembody">
+            <div class="itemtitle">${esc(f.nome)}</div>
+            <div class="itemmeta">${esc(f.telefono||'')}${f.note?' · '+esc(f.note):''}</div>
+          </div>
+          <div class="rowactions">
+            ${waLink(f.telefono) ? `<a class="btn wa small" href="${waLink(f.telefono)}" target="_blank" rel="noopener">💬 Apri chat</a>` : ''}
+            <button class="btn danger small" data-action="delete-fornitore" data-id="${f.id}">Elimina</button>
+          </div>
+        </div>`).join('')}
+  `;
+}
+
+// ---------- modals ----------
+function renderModal(){
+  if(state.modal.type === 'capo') return renderCapoModal(state.modal.data);
+  if(state.modal.type === 'movimento') return renderMovimentoModal();
+  if(state.modal.type === 'fornitore') return renderFornitoreModal();
+  if(state.modal.type === 'impostazioni') return renderImpostazioniModal();
+  if(state.modal.type === 'annuncio') return renderAnnuncioModal(state.modal.data, state.modal.result);
+  return '';
+}
+
+function renderImpostazioniModal(){
+  return `
+    <div class="modalback" data-close="modal">
+      <div class="modal">
+        <div class="modaltitle">Impostazioni</div>
+        <div class="field full genfield">
+          <label>Chiave API Anthropic (facoltativa)</label>
+          <input type="password" id="apikey-input" value="${esc(state.settings.apiKey||'')}" placeholder="sk-ant-...">
+        </div>
+        <div class="field full genfield">
+          <label>Maggiorazione cambio PayPal stimata (%)</label>
+          <input type="number" step="0.5" min="0" id="markup-input" value="${state.settings.paypalMarkupPct}">
+        </div>
+        <div class="tagsub">Se la inserisci, nel generatore di annunci compare il pulsante "Migliora con AI" che riscrive titolo e descrizione in modo più naturale. La chiave resta salvata solo su questo telefono/PC e viene usata solo per le chiamate che fai tu. Puoi crearne una su console.anthropic.com — l'uso ha un costo minimo a chiamata sul tuo account.</div>
+        <div class="modalactions">
+          <button type="button" class="btn ghost" data-close="modal">Chiudi</button>
+          <button type="button" class="btn" data-action="save-impostazioni">Salva</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderAnnuncioModal(capo, result){
+  const tplKey = mapCategoriaToTemplate(capo.categoria);
+  return `
+    <div class="modalback" data-close="modal">
+      <div class="modal">
+        <div class="modaltitle">Annuncio per: ${esc(capo.nome)}</div>
+        <form id="annuncio-form">
+          <div class="formgrid">
+            <div class="field"><label>Tipo capo</label>
+              <select name="categoriaTemplate">${Object.keys(TEMPLATE_CATEGORIE).map(k=>`<option ${k===tplKey?'selected':''}>${k}</option>`).join('')}</select>
+            </div>
+            <div class="field"><label>Marca</label><input name="marca" placeholder="Es. Nike"></div>
+            <div class="field"><label>Colore</label><input name="colore" placeholder="Es. Blu"></div>
+            <div class="field"><label>Condizione</label>
+              <select name="condizione">${CONDIZIONI.map(c=>`<option>${c}</option>`).join('')}</select>
+            </div>
+            <div class="field full"><label>Dettagli extra (facoltativo)</label><input name="dettagli" placeholder="Es. leggero segno di utilizzo sulla suola"></div>
+          </div>
+          <div class="modalactions" style="margin-top:12px;">
+            <button type="submit" class="btn">Genera annuncio</button>
+          </div>
+        </form>
+        ${result ? `
+          <div style="margin-top:16px;">
+            <div class="genlabel">Titolo</div>
+            <div class="genoutput" id="out-titolo">${esc(result.titolo)}</div>
+            <div class="genlabel">Descrizione</div>
+            <div class="genoutput" id="out-descrizione">${esc(result.descrizione)}</div>
+            <div class="copybar">
+              <button type="button" class="btn small" data-action="copia" data-target="out-titolo">Copia titolo</button>
+              <button type="button" class="btn small" data-action="copia" data-target="out-descrizione">Copia descrizione</button>
+              <button type="button" class="btn small ghost" data-action="copia-tutto">Copia tutto</button>
+              ${state.settings.apiKey ? `<button type="button" class="btn small alt-ai" id="ai-migliora-btn" data-action="migliora-ai">✨ Migliora con AI</button>` : ''}
+              <a class="btn small wa" href="https://www.vinted.it" target="_blank" rel="noopener">Apri Vinted →</a>
+            </div>
+            <div class="tagsub" id="ai-status" style="margin-top:6px;"></div>
+          </div>
+        ` : ''}
+      </div>
+    </div>
+  `;
+}
+
+function renderCapoModal(c){
+  const isEdit = !!c;
+  const stato = c?.stato || 'disponibile';
+  const fotos = state.modal.fotosTemp || [];
+  return `
+    <div class="modalback" data-close="modal">
+      <div class="modal">
+        <div class="modaltitle">${isEdit ? 'Modifica capo' : 'Nuovo capo'}</div>
+        <form id="capo-form">
+          <div class="field full">
+            <label>Foto (puoi selezionarne più di una insieme, verranno ordinate per data/ora)</label>
+            <label class="photobtn">Scegli foto dalla galleria<input type="file" accept="image/*" multiple id="foto-input" style="display:none;"></label>
+            <div class="photo-multi-row" id="photo-multi-row">
+              ${fotos.map((f,i) => `
+                <div class="photo-multi-item ${i===0?'cover':''}" data-idx="${i}">
+                  <img src="${f}">
+                  <button type="button" class="photo-x" data-action="rimuovi-foto" data-idx="${i}">×</button>
+                  ${i!==0 ? `<button type="button" class="photo-star" data-action="copertina-foto" data-idx="${i}" title="Rendi copertina">★</button>` : ''}
+                </div>`).join('')}
+            </div>
+            ${fotos.length ? `<button type="button" class="btn ghost small photo-enhance-btn" data-action="ottimizza-foto">✨ Ottimizza luce/contrasto copertina</button>` : ''}
+          </div>
+          <div class="formgrid">
+            <div class="field full"><label>Nome capo</label><input name="nome" value="${esc(c?.nome||'')}" placeholder="Es. Giacca in denim" required></div>
+            <div class="field"><label>Categoria</label><input name="categoria" value="${esc(c?.categoria||'')}" placeholder="Es. Giacche"></div>
+            <div class="field"><label>Taglia</label><input name="taglia" value="${esc(c?.taglia||'')}" placeholder="Es. M"></div>
+            <div class="field full currency-row">
+              <div class="field"><label>Costo acquisto</label><input type="number" step="0.01" min="0" name="costoAcquisto" id="costo-input" value="${c?.costoAcquistoValuta==='USD' ? (c?.costoAcquistoOriginale ?? '') : (c?.costoAcquisto ?? '')}" required></div>
+              <div class="field"><label>Valuta</label><select name="valuta" id="valuta-select"><option value="EUR" ${c?.costoAcquistoValuta!=='USD'?'selected':''}>EUR</option><option value="USD" ${c?.costoAcquistoValuta==='USD'?'selected':''}>USD</option></select></div>
+              <div class="cambio-note" id="cambio-note">${c?.costoAcquistoValuta==='USD' ? `≈ ${fmt(c.costoAcquisto)} (cambio + maggiorazione PayPal applicati)` : ''}</div>
+            </div>
+            <div class="field"><label>Data acquisto</label><input type="date" name="dataAcquisto" value="${c?.dataAcquisto || new Date().toISOString().slice(0,10)}"></div>
+            <div class="field"><label>Piattaforma</label>
+              <select name="piattaforma">${PIATTAFORME.map(p=>`<option ${p===(c?.piattaforma||PIATTAFORME[0])?'selected':''}>${p}</option>`).join('')}</select>
+            </div>
+            <div class="field"><label>Fornitore</label>
+              <select name="fornitoreId">
+                <option value="">— nessuno —</option>
+                ${state.fornitori.map(f=>`<option value="${f.id}" ${c?.fornitoreId===f.id?'selected':''}>${esc(f.nome)}</option>`).join('')}
+              </select>
+            </div>
+            <div class="field"><label>Stato</label>
+              <select name="stato" id="stato-select">
+                <option value="disponibile" ${stato==='disponibile'?'selected':''}>Disponibile</option>
+                <option value="venduto" ${stato==='venduto'?'selected':''}>Venduto</option>
+              </select>
+            </div>
+            <div id="venduto-fields" style="display:${stato==='venduto'?'contents':'none'};">
+              <div class="field"><label>Prezzo di vendita</label><input type="number" step="0.01" min="0" name="prezzoVendita" value="${c?.prezzoVendita ?? ''}"></div>
+              <div class="field"><label>Spese (spedizione/commissioni)</label><input type="number" step="0.01" min="0" name="speseAggiuntive" value="${c?.speseAggiuntive ?? ''}"></div>
+              <div class="field"><label>Data vendita</label><input type="date" name="dataVendita" value="${c?.dataVendita || new Date().toISOString().slice(0,10)}"></div>
+            </div>
+          </div>
+          <div class="modalactions">
+            <button type="button" class="btn ghost" data-close="modal">Annulla</button>
+            <button type="submit" class="btn">Salva</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  `;
+}
+
+function renderMovimentoModal(){
+  return `
+    <div class="modalback" data-close="modal">
+      <div class="modal">
+        <div class="modaltitle">Nuovo movimento</div>
+        <form id="movimento-form">
+          <div class="formgrid">
+            <div class="field"><label>Tipo</label>
+              <select name="tipo"><option value="uscita">Uscita</option><option value="entrata">Entrata</option></select>
+            </div>
+            <div class="field"><label>Categoria</label>
+              <select name="categoria">${CATEGORIE_MOV.map(c=>`<option>${c}</option>`).join('')}</select>
+            </div>
+            <div class="field full"><label>Descrizione</label><input name="descrizione" placeholder="Es. Buste per spedizioni" required></div>
+            <div class="field"><label>Importo</label><input type="number" step="0.01" min="0" name="importo" required></div>
+            <div class="field"><label>Data</label><input type="date" name="data" value="${new Date().toISOString().slice(0,10)}"></div>
+          </div>
+          <div class="modalactions">
+            <button type="button" class="btn ghost" data-close="modal">Annulla</button>
+            <button type="submit" class="btn">Salva</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  `;
+}
+
+function renderFornitoreModal(){
+  return `
+    <div class="modalback" data-close="modal">
+      <div class="modal">
+        <div class="modaltitle">Nuovo fornitore</div>
+        <form id="fornitore-form">
+          <div class="formgrid">
+            <div class="field full"><label>Nome</label><input name="nome" placeholder="Es. Ingrosso Rossi" required></div>
+            <div class="field full"><label>Numero WhatsApp</label><input name="telefono" placeholder="Es. +39 333 1234567" required></div>
+            <div class="field full"><label>Note</label><input name="note" placeholder="Facoltativo"></div>
+          </div>
+          <div class="modalactions">
+            <button type="button" class="btn ghost" data-close="modal">Annulla</button>
+            <button type="submit" class="btn">Salva</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  `;
+}
+
+// ---------- image resize helper ----------
+function resizeImage(file, maxWidth, quality){
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const img = new Image();
+      img.onload = () => {
+        const scale = Math.min(1, maxWidth / img.width);
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL('image/jpeg', quality));
+      };
+      img.onerror = reject;
+      img.src = reader.result;
+    };
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+
+function enhanceImage(dataUrl){
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      const canvas = document.createElement('canvas');
+      canvas.width = img.width; canvas.height = img.height;
+      const ctx = canvas.getContext('2d');
+      ctx.filter = 'contrast(1.12) brightness(1.06) saturate(1.08)';
+      ctx.drawImage(img, 0, 0);
+      resolve(canvas.toDataURL('image/jpeg', 0.7));
+    };
+    img.onerror = reject;
+    img.src = dataUrl;
+  });
+}
+
+// ---------- event handling ----------
+function attachHandlers(){
+  const app = document.getElementById('app');
+
+  app.querySelectorAll('[data-tab]').forEach(el => el.addEventListener('click', () => setState({tab: el.dataset.tab, modal:null})));
+  app.querySelectorAll('[data-filtro]').forEach(el => el.addEventListener('click', () => setState({filtroMagazzino: el.dataset.filtro})));
+
+  app.querySelectorAll('[data-action="open-capo"]').forEach(el => el.addEventListener('click', () => setState({modal:{type:'capo', data:null, fotosTemp:[]}})));
+  app.querySelectorAll('[data-action="open-movimento"]').forEach(el => el.addEventListener('click', () => setState({modal:{type:'movimento'}})));
+  app.querySelectorAll('[data-action="open-fornitore"]').forEach(el => el.addEventListener('click', () => setState({modal:{type:'fornitore'}})));
+  app.querySelectorAll('[data-action="open-impostazioni"]').forEach(el => el.addEventListener('click', () => setState({modal:{type:'impostazioni'}})));
+
+  const tradBtn = app.querySelector('[data-action="traduci"]');
+  if(tradBtn) tradBtn.addEventListener('click', async () => {
+    const input = document.getElementById('trad-input').value.trim();
+    const status = document.getElementById('trad-status');
+    if(!input) return;
+    status.textContent = 'Traduco…';
+    try{
+      const testo = await traduciITtoEN(input);
+      document.getElementById('trad-output').value = testo;
+      status.textContent = '';
+    }catch(e){ console.error(e); status.textContent = 'Traduzione non riuscita, controlla la connessione.'; }
+  });
+  const copiaTradBtn = app.querySelector('[data-action="copia-traduzione"]');
+  if(copiaTradBtn) copiaTradBtn.addEventListener('click', () => {
+    const text = document.getElementById('trad-output').value;
+    if(text) navigator.clipboard?.writeText(text).then(()=>{ copiaTradBtn.textContent='Copiato ✓'; setTimeout(()=>{ copiaTradBtn.textContent='Copia traduzione'; },1200); });
+  });
+
+  const aiRiepilogoBtn = app.querySelector('[data-action="ai-riepilogo"]');
+  if(aiRiepilogoBtn) aiRiepilogoBtn.addEventListener('click', async () => {
+    const status = document.getElementById('ai-dash-status');
+    const out = document.getElementById('ai-dash-output');
+    status.textContent = 'Preparo il riepilogo…';
+    out.innerHTML = '';
+    try{
+      const stats = computeStats();
+      const prompt = `Sei un assistente per chi rivende vestiti usati. Ecco i dati aggregati della mia attività:\nSaldo netto: ${fmt(stats.saldo)}\nEntrate totali: ${fmt(stats.entrateTotali)}\nUscite totali: ${fmt(stats.usciteTotali)}\nMargine sui capi venduti: ${fmt(stats.margineVenduti)}\nCapi venduti: ${stats.nVenduti}, capi ancora in magazzino: ${stats.nDisponibili} (valore ${fmt(stats.valoreMagazzino)})\nPer categoria:\n${categoriaStatsPerAI()}\nScrivi un riepilogo breve (max 120 parole) in italiano, con 2-3 consigli pratici e concreti per migliorare i margini o la rotazione del magazzino.`;
+      const testo = await chiamaClaudeTesto(prompt);
+      out.innerHTML = `<div class="ai-output">${esc(testo)}</div>`;
+      status.textContent = '';
+    }catch(e){ console.error(e); status.textContent = 'Errore nella chiamata AI. Controlla la chiave nelle Impostazioni.'; }
+  });
+  const aiConsigliBtn = app.querySelector('[data-action="ai-consigli"]');
+  if(aiConsigliBtn) aiConsigliBtn.addEventListener('click', async () => {
+    const status = document.getElementById('ai-dash-status');
+    const out = document.getElementById('ai-dash-output');
+    status.textContent = 'Analizzo la tua cronologia…';
+    out.innerHTML = '';
+    try{
+      const prompt = `Sei un assistente per chi rivende vestiti usati su Vinted. Non hai accesso a dati di mercato in tempo reale: basati SOLO sui dati storici che ti fornisco. Ecco le performance per categoria dei capi che ho già venduto:\n${categoriaStatsPerAI() || 'Nessun dato ancora disponibile.'}\nIn italiano, suggerisci in modo breve (max 100 parole) quali tipi di capi simili converrebbe cercare per i prossimi acquisti, spiegando perché basandoti su questi numeri. Specifica chiaramente che è un consiglio basato sulla mia cronologia e non su dati di mercato live.`;
+      const testo = await chiamaClaudeTesto(prompt);
+      out.innerHTML = `<div class="ai-output">${esc(testo)}</div>`;
+      status.textContent = '';
+    }catch(e){ console.error(e); status.textContent = 'Errore nella chiamata AI. Controlla la chiave nelle Impostazioni.'; }
+  });
+  app.querySelectorAll('[data-action="open-annuncio"]').forEach(el => el.addEventListener('click', () => {
+    const capo = state.capi.find(c => c.id === el.dataset.id);
+    setState({modal:{type:'annuncio', data:capo, result:null}});
+  }));
+  app.querySelectorAll('[data-action="save-impostazioni"]').forEach(el => el.addEventListener('click', () => {
+    const key = document.getElementById('apikey-input').value.trim();
+    const markup = Number(document.getElementById('markup-input').value)||0;
+    saveSettings({apiKey:key, paypalMarkupPct: markup});
+    setState({modal:null});
+  }));
+  app.querySelectorAll('[data-action="copia"]').forEach(el => el.addEventListener('click', () => {
+    const text = document.getElementById(el.dataset.target).innerText;
+    navigator.clipboard?.writeText(text).then(()=>{ el.textContent = 'Copiato ✓'; setTimeout(()=>render(),1200); });
+  }));
+  app.querySelectorAll('[data-action="copia-tutto"]').forEach(el => el.addEventListener('click', () => {
+    const t = document.getElementById('out-titolo').innerText;
+    const d = document.getElementById('out-descrizione').innerText;
+    navigator.clipboard?.writeText(t + '\n\n' + d).then(()=>{ el.textContent = 'Copiato ✓'; setTimeout(()=>render(),1200); });
+  }));
+  app.querySelectorAll('[data-action="migliora-ai"]').forEach(el => el.addEventListener('click', async () => {
+    const statusEl = document.getElementById('ai-status');
+    const titolo = document.getElementById('out-titolo').innerText;
+    const descrizione = document.getElementById('out-descrizione').innerText;
+    statusEl.textContent = 'Sto migliorando il testo…';
+    try{
+      const resp = await fetch('https://api.anthropic.com/v1/messages', {
+        method:'POST',
+        headers:{
+          'Content-Type':'application/json',
+          'x-api-key': state.settings.apiKey,
+          'anthropic-version':'2023-06-01',
+          'anthropic-dangerous-direct-browser-access':'true'
+        },
+        body: JSON.stringify({
+          model:'claude-sonnet-4-6',
+          max_tokens:400,
+          messages:[{role:'user', content:`Riscrivi in italiano naturale e accattivante per un annuncio Vinted questo titolo e questa descrizione, mantenendo taglia/colore/condizione/marca se presenti. Rispondi SOLO in questo formato, senza altro testo:\nTITOLO: ...\nDESCRIZIONE: ...\n\nTITOLO ORIGINALE: ${titolo}\nDESCRIZIONE ORIGINALE: ${descrizione}`}]
+        })
+      });
+      const data = await resp.json();
+      const text = (data.content||[]).map(b=>b.text||'').join('');
+      const mt = text.match(/TITOLO:\s*([\s\S]*?)\nDESCRIZIONE:\s*([\s\S]*)/i);
+      if(mt){
+        state.modal.result = { titolo: mt[1].trim(), descrizione: mt[2].trim() };
+        statusEl.textContent = '';
+        render();
+      } else {
+        statusEl.textContent = 'Risposta AI non riconosciuta, riprova.';
+      }
+    }catch(e){
+      console.error(e);
+      statusEl.textContent = 'Errore nella chiamata AI. Controlla la chiave API e la connessione.';
+    }
+  }));
+  app.querySelectorAll('[data-action="edit-capo"]').forEach(el => el.addEventListener('click', () => {
+    const capo = state.capi.find(c => c.id === el.dataset.id);
+    const fotosTemp = capo?.fotos && capo.fotos.length ? [...capo.fotos] : (capo?.foto ? [capo.foto] : []);
+    setState({modal:{type:'capo', data:capo, fotosTemp}});
+  }));
+  app.querySelectorAll('[data-action="delete-capo"]').forEach(el => el.addEventListener('click', () => {
+    if(confirm('Eliminare questo capo?')){ deleteCapo(el.dataset.id); render(); }
+  }));
+  app.querySelectorAll('[data-action="delete-movimento"]').forEach(el => el.addEventListener('click', () => {
+    if(confirm('Eliminare questo movimento?')){ deleteMovimento(el.dataset.id); render(); }
+  }));
+  app.querySelectorAll('[data-action="delete-fornitore"]').forEach(el => el.addEventListener('click', () => {
+    if(confirm('Eliminare questo fornitore?')){ deleteFornitore(el.dataset.id); render(); }
+  }));
+  app.querySelectorAll('[data-close="modal"]').forEach(el => el.addEventListener('click', (e) => {
+    if(e.target === el) setState({modal:null});
+  }));
+
+  const closeBtn = app.querySelector('.modalactions [data-close="modal"]');
+  if(closeBtn) closeBtn.addEventListener('click', () => setState({modal:null}));
+
+  const reinvestSlider = document.getElementById('reinvest-slider');
+  if(reinvestSlider) reinvestSlider.addEventListener('input', (e) => { saveSettings({reinvestPct: Number(e.target.value)}); render(); });
+
+  const statoSelect = document.getElementById('stato-select');
+  if(statoSelect) statoSelect.addEventListener('change', (e) => {
+    document.getElementById('venduto-fields').style.display = e.target.value === 'venduto' ? 'contents' : 'none';
+  });
+
+  const fotoInput = document.getElementById('foto-input');
+  if(fotoInput) fotoInput.addEventListener('change', async (e) => {
+    const files = Array.from(e.target.files || []).sort((a,b) => a.lastModified - b.lastModified ? b.lastModified - a.lastModified : 0);
+    files.sort((a,b) => b.lastModified - a.lastModified); // più recenti prima
+    try{
+      for(const file of files.slice(0,4)){
+        const dataUrl = await resizeImage(file, 380, 0.6);
+        state.modal.fotosTemp = [...(state.modal.fotosTemp||[]), dataUrl].slice(0,4);
+      }
+      render();
+    }catch(err){ console.error(err); alert('Non sono riuscito a caricare una delle foto.'); }
+  });
+  app.querySelectorAll('[data-action="rimuovi-foto"]').forEach(el => el.addEventListener('click', () => {
+    const idx = Number(el.dataset.idx);
+    state.modal.fotosTemp = (state.modal.fotosTemp||[]).filter((_,i) => i!==idx);
+    render();
+  }));
+  app.querySelectorAll('[data-action="copertina-foto"]').forEach(el => el.addEventListener('click', () => {
+    const idx = Number(el.dataset.idx);
+    const arr = [...(state.modal.fotosTemp||[])];
+    const [chosen] = arr.splice(idx,1);
+    arr.unshift(chosen);
+    state.modal.fotosTemp = arr;
+    render();
+  }));
+  const enhanceBtn = app.querySelector('[data-action="ottimizza-foto"]');
+  if(enhanceBtn) enhanceBtn.addEventListener('click', async () => {
+    const cover = (state.modal.fotosTemp||[])[0];
+    if(!cover) return;
+    enhanceBtn.textContent = 'Ottimizzo…';
+    try{
+      const migliorata = await enhanceImage(cover);
+      state.modal.fotosTemp[0] = migliorata;
+      render();
+    }catch(err){ console.error(err); }
+  });
+
+  const valutaSelect = document.getElementById('valuta-select');
+  const costoInput = document.getElementById('costo-input');
+  const cambioNote = document.getElementById('cambio-note');
+  async function aggiornaCambioNote(){
+    if(!valutaSelect || !costoInput || !cambioNote) return;
+    if(valutaSelect.value !== 'USD' || !costoInput.value){ cambioNote.textContent=''; return; }
+    cambioNote.textContent = 'Calcolo il cambio…';
+    const rate = await getUsdEurRate();
+    if(rate){ cambioNote.textContent = `≈ ${fmt(convertUsdToEur(Number(costoInput.value)||0, rate))} (cambio + maggiorazione PayPal ${state.settings.paypalMarkupPct}%)`; }
+    else cambioNote.textContent = 'Cambio non disponibile offline: verrà calcolato al salvataggio se sei online.';
+  }
+  if(valutaSelect) valutaSelect.addEventListener('change', aggiornaCambioNote);
+  if(costoInput) costoInput.addEventListener('change', aggiornaCambioNote);
+
+  const capoForm = document.getElementById('capo-form');
+  if(capoForm) capoForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const submitBtn = capoForm.querySelector('button[type="submit"]');
+    const fd = new FormData(capoForm);
+    const stato = fd.get('stato');
+    const valuta = fd.get('valuta');
+    const rawCosto = Number(fd.get('costoAcquisto'))||0;
+    let costoAcquisto = rawCosto;
+    if(valuta === 'USD'){
+      submitBtn.textContent = 'Converto il cambio…';
+      submitBtn.disabled = true;
+      const rate = await getUsdEurRate();
+      costoAcquisto = rate ? convertUsdToEur(rawCosto, rate) : rawCosto;
+      submitBtn.disabled = false;
+    }
+    const data = {
+      nome: fd.get('nome').trim(),
+      categoria: (fd.get('categoria')||'').trim(),
+      taglia: (fd.get('taglia')||'').trim(),
+      costoAcquisto,
+      costoAcquistoValuta: valuta,
+      costoAcquistoOriginale: rawCosto,
+      dataAcquisto: fd.get('dataAcquisto'),
+      piattaforma: fd.get('piattaforma'),
+      fornitoreId: fd.get('fornitoreId') || null,
+      stato,
+      prezzoVendita: stato==='venduto' ? Number(fd.get('prezzoVendita'))||0 : null,
+      speseAggiuntive: stato==='venduto' ? Number(fd.get('speseAggiuntive'))||0 : 0,
+      dataVendita: stato==='venduto' ? fd.get('dataVendita') : null,
+      fotos: state.modal.fotosTemp || [],
+      foto: (state.modal.fotosTemp||[])[0] || null,
+    };
+    if(state.modal.data) updateCapo(state.modal.data.id, data); else addCapo(data);
+    setState({modal:null});
+  });
+
+  const movForm = document.getElementById('movimento-form');
+  if(movForm) movForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(movForm);
+    addMovimento({ tipo: fd.get('tipo'), categoria: fd.get('categoria'), descrizione: fd.get('descrizione').trim(), importo: Number(fd.get('importo'))||0, data: fd.get('data') });
+    setState({modal:null});
+  });
+
+  const annForm = document.getElementById('annuncio-form');
+  if(annForm) annForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(annForm);
+    const extra = { categoriaTemplate: fd.get('categoriaTemplate'), marca: fd.get('marca'), colore: fd.get('colore'), condizione: fd.get('condizione'), dettagli: fd.get('dettagli') };
+    const result = generaAnnuncio(state.modal.data, extra);
+    setState({modal:{...state.modal, result}});
+  });
+
+  const fornForm = document.getElementById('fornitore-form');
+  if(fornForm) fornForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(fornForm);
+    addFornitore({ nome: fd.get('nome').trim(), telefono: fd.get('telefono').trim(), note: (fd.get('note')||'').trim() });
+    setState({modal:null});
+  });
+}
+
+render();
+</script>
+</body>
+</html>
